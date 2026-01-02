@@ -1,0 +1,29 @@
+{
+  "splits": {
+    "beginner": {
+      "fitness": ["Full-body strength", "Cardio base", "Mobility reset"],
+      "boxing": ["Boxing fundamentals", "Shadowboxing + bag", "Footwork & defense"],
+      "hybrid": ["Full-body strength", "Boxing fundamentals", "Recovery flow"]
+    },
+    "intermediate": {
+      "fitness": ["Strength focus", "Conditioning intervals", "Athletic power"],
+      "boxing": ["Technique + combos", "Bag power rounds", "Conditioning + core"],
+      "hybrid": ["Strength focus", "Boxing technique", "Conditioning + mobility"]
+    },
+    "advanced": {
+      "fitness": ["Max strength", "Explosive power", "Energy system work"],
+      "boxing": ["Technical spar prep", "High-output bag rounds", "Footwork speed"],
+      "hybrid": ["Max strength", "Boxing output", "Recovery precision"]
+    }
+  },
+  "equipment": {
+    "minimal": ["Bodyweight", "Resistance bands", "Jump rope"],
+    "standard": ["Dumbbells", "Kettlebells", "Bench", "Jump rope"],
+    "full": ["Barbell", "Racks", "Sled", "Heavy bag", "Rowers"]
+  },
+  "recovery": [
+    "Breathing reset",
+    "Mobility flow",
+    "Zone 2 walk"
+  ]
+}
